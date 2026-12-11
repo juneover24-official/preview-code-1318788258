@@ -1,7 +1,7 @@
 {
   "qq_number": "1318788258",
   "group_number": "1054628014",
-  "updated_at": "2026-12-11T06:10:33+00:00",
+  "updated_at": "2026-12-11T06:11:47+00:00",
   "skins": [
     {
       "name": "漉の藏春可爱脆",
@@ -30,6 +30,13 @@
       "thumb": "漉_藏春可爱脆.bds_py_26_light_thumb.png",
       "full": "漉_藏春可爱脆.bds_py_26_light_thumb.png",
       "file_id": "41181508"
+    },
+    {
+      "name": "漉の藏春可爱脆",
+      "file": "漉_藏春可爱脆_融合.bdi",
+      "thumb": "漉_藏春可爱脆_融合.bdi_py_26_light_thumb.png",
+      "full": "漉_藏春可爱脆_融合.bdi_py_26_light_thumb.png",
+      "file_id": "41121906"
     }
   ]
 }
